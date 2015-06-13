@@ -30,4 +30,6 @@ void draw() {
 }
 ````
 
+p. 466 - Update text to "The rectangle on the right has a mass six times larger than that of the rectangle on the `left`."
+
 p. 568 - Caption for Figure 36-6, the word "captures" should be singular
