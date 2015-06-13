@@ -18,5 +18,16 @@ p. 232 - Caption for Figure 18-2, the word "captures" should be singular
 
 p. 234 - Caption for Figure 18-3, the word "captures" should be singular
 
-p. 568 - Caption for Figure 36-6, the word "captures" should be singular
+p. 464 - Code is incorrect in 31-12, update to this:
 
+````
+void draw() {
+  background(0);
+  for (ArrowParticle part : p) {
+    part.update();
+    part.display();
+  }
+}
+````
+
+p. 568 - Caption for Figure 36-6, the word "captures" should be singular
