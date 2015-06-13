@@ -2,7 +2,7 @@ This page lists known errors in the Second Edition of [_Processing: A Programmin
 
 pp. 14-15 - Images for codes 2-07 and 2-08 are reversed. (Thank you S. Monge!)
 
-p. 237 - In code 18-04, there is a missing  ‘{' at the end of if 
+p. 237 - In code 18-04, there is a missing  ‘{' here: 
 
 ```
 // Move to room 2
