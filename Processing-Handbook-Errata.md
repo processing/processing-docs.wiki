@@ -2,6 +2,16 @@ This page lists known errors in the Second Edition of [_Processing: A Programmin
 
 pp. 14-15 - Images for codes 2-07 and 2-08 are reversed. (Thank you S. Monge!)
 
+p. 237 - In code 18-04, there is a missing  ‘{' at the end of if 
+
+```
+// Move to room 2
+if (x > width+r) 
+	mode = 2;
+	x = r; 
+}
+```
+
 p. 231 - Caption for Figure 18-1, the word "captures" should be singular
 
 p. 232 - Caption for Figure 18-2, the word "captures" should be singular
@@ -9,3 +19,4 @@ p. 232 - Caption for Figure 18-2, the word "captures" should be singular
 p. 234 - Caption for Figure 18-3, the word "captures" should be singular
 
 p. 568 - Caption for Figure 36-6, the word "captures" should be singular
+
