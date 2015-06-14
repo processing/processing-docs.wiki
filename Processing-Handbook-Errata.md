@@ -32,4 +32,6 @@ void draw() {
 
 p. 466 - Update text to "The rectangle on the right has a mass six times larger than that of the rectangle on the `left`."
 
+p. 543 - The line `image(arch, 0, 0);` should be removed from the first line of `draw()`
+
 p. 568 - Caption for Figure 36-6, the word "captures" should be singular
