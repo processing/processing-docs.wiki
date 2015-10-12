@@ -15,7 +15,7 @@
 * TK
 
 ### Books 
-* TK
+* See the [[books page|https://processing.org/books/]] on the Processing site
 
 ### Processing Resources
 * TK
