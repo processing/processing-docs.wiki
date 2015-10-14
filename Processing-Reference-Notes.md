@@ -6,6 +6,6 @@ To build the Reference files, it's necessary to have three repositories checked 
 * /processing/processing-docs/
 * /processing/processing-sound/
 
-The Reference HTML files are created by taking Javadoc and custom Javadoc-style elements from the JAVA files and combining this with information from hand-edited XML files. The XML files contain the descriptions and the examples. The JAVA files contain the parameters, description of parameters, the category for the Index, the related functions, and more.
+The Reference HTML files are created by taking Javadoc and custom Javadoc-style elements from JAVA files and combining this with information from hand-edited XML files. The XML files contain the descriptions and the examples. The JAVA files contain the parameters, description of parameters, the category for the Index, the related functions, and more.
 
-The scripts to build the Reference HTML files are in the `java-generate` folder. Specifically, run the `processingrefBuild.sh` file inside `java-generate\ReferenceGenerator\`
+The script to build the Reference HTML files are in the `java-generate` folder. Run the `processingrefBuild.sh` file inside `java-generate\ReferenceGenerator\`
