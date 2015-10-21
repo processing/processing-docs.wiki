@@ -1,5 +1,7 @@
 > This file is incomplete, it was started on 14 October 2015 as a start to documenting our complicated Reference generation code
 
+# Basics 
+
 To build the Reference files, it's necessary to have three repositories checked out within the same folder:
 
 * /processing/processing/
@@ -12,4 +14,4 @@ The script to build the Reference HTML files are in the `java-generate` folder. 
 
 # XML Files
 
-The descriptions and examples for the reference are stored in XML files. These XML files used to contain the entire reference and we moved to the split Javadoc/XML merge system later. 
+The descriptions and examples for the Reference are stored in XML files located [here](https://github.com/processing/processing-docs/tree/master/content/api_en). These XML files used to contain the entire reference and we moved to the split Javadoc/XML merge system later. Some (many) parts of the Java language are included in the Processing Reference and these are built entirely from the XML files. These files are in the `include` folder located [here](https://github.com/processing/processing-docs/tree/master/content/api_en/include).
