@@ -10,6 +10,6 @@ The Reference HTML files are created by taking Javadoc and custom Javadoc-style 
 
 The script to build the Reference HTML files are in the `java-generate` folder. Run the `processingrefBuild.sh` file inside `java-generate\ReferenceGenerator\`
 
-*** XML Files
+***XML Files
 
 The descriptions and examples for the reference are stored in XML files. These XML files used to contain the entire reference and we moved to the split Javadoc/XML merge system later. 
