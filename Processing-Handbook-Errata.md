@@ -1,6 +1,6 @@
 This page lists known errors in the Second Edition of [_Processing: A Programming Handbook for Visual Designers and Artists_](https://processing.org/handbook/) by Casey Reas and Ben Fry (December 2014, MIT Press). If you see an error, please add it to the [Issues](https://github.com/processing/processing-docs/issues) list here in the [processing/processing-docs](https://github.com/processing/processing-docs) repository. Please include the page number and description. 
 
-## For First Printing
+### Corrections for second printing
 
 pp. 14-15 - Images for codes 2-07 and 2-08 are reversed. (Thank you S. Monge!)
 
@@ -40,7 +40,7 @@ p. 547 - In the sentence "The P3D renderer for drawing in three dimensions is di
 
 p. 568 - Caption for Figure 36-6, the word "captures" should be singular
 
-## For Second Printing
+### Corrections for third printing
 
 pp. 101 - Line 13 of code 7-23 is incorrect, the correct code is: (Thank you "sonification"!)
 
