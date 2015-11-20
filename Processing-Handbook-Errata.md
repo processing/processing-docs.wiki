@@ -2,6 +2,25 @@ This page lists known errors in the Second Edition of [_Processing: A Programmin
 
 pp. 14-15 - Images for codes 2-07 and 2-08 are reversed. (Thank you S. Monge!)
 
+pp. 101 - Line 13 of code 7-23 is incorrect, the correct code is: (Thank you "sonification"!)
+
+```
+void setup() {
+  size(200, 100);
+}
+
+void draw() {
+  background(204);
+  if (mousePressed == true) {
+    cursor(HAND);  // Draw cursor as hand
+  } else {
+    cursor(CROSS);
+  }
+  line(mouseX, 0, mouseX, height);
+  line(0, mouseY, width, mouseY);
+}
+```
+
 p. 237 - In code 18-04, there is a missing  ‘{' here: 
 
 ```
