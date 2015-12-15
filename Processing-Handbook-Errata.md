@@ -2,7 +2,7 @@ This page lists known errors in the Second Edition of [_Processing: A Programmin
 
 ### Corrections for second printing
 
-pp. 14-15 - Images for codes 2-07 and 2-08 are reversed. (Thank you S. Monge!) [See processing/processing-docs##277]
+pp. 14-15 - Images for codes 2-07 and 2-08 are reversed. (Thank you S. Monge!) [See processing/processing-docs#277]
 
 p. 237 - In code 18-04, there is a missing  ‘{' here, this is correct: 
 
