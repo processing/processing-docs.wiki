@@ -1,14 +1,14 @@
 **This is a place for Processing related teaching resources&mdash;links to syllabi, workshop materials, helper tools for teaching / classroom. Feel free to add things you create here (just click the "Edit" button). For examples and demos without related syllabi or teaching materials please see [TK]**
 
 
-###Class / workshop syllabi
+### Class / workshop syllabi
 
 * TK
 
-###Tools
+### Tools
 * TK
 
-###Tutorials
+### Tutorials
 * TK
 
 ### Videos
