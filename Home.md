@@ -3,4 +3,4 @@ Please visit the [processing repository wiki](https://github.com/processing/proc
 Right now, we have these pages in the processing-docs repository:
 
 * [Processing Handbook Errata](https://github.com/processing/processing-docs/wiki/Processing-Handbook-Errata)
-* [Processing Reference Notes]()
+* [Processing Reference Notes](https://github.com/processing/processing-docs/wiki/Processing-Reference-Notes)
